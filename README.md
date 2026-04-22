@@ -63,9 +63,9 @@ Prepare a CSV file with the following three columns:
 ```csv
 user_name,name,manager
 jsmith,Jane Smith,
-bwilson,Bob Wilson,jsmith
-ataylor,Alice Taylor,jsmith
-mdavis,Mark Davis,bwilson
+bwilson,Bob Wilson,Jane Smith
+ataylor,Alice Taylor,Jane Smith
+mdavis,Mark Davis,Bob Wilson
 ```
 
 A sample dataset is available at `data/synthetic_data.csv` for quick testing.
