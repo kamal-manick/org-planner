@@ -1,0 +1,8 @@
+[server]
+port = 6747
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base="light"
